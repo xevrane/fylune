@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-26
+
+### Changed
+- The project moved to [`xevrane/fylune`](https://github.com/xevrane/fylune); Docker images are now published to `ghcr.io/xevrane/fylune`.
+
 ### Fixed
 - Closing any dialog returns keyboard focus to the control that opened it (shared `Dialog` and `AlertDialog` components), instead of dropping it to the top of the page.
 - Updated `@radix-ui/react-dialog` to 1.3.4.
