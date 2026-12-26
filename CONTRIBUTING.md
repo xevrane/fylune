@@ -10,7 +10,7 @@ Thank you for contributing to Fylune. We aim to keep the codebase restrained, st
 ## Local Setup
 
 ```bash
-git clone https://github.com/Ansh-Vortex/fylune.git
+git clone https://github.com/xevrane/fylune.git
 cd fylune
 pnpm install
 pnpm dev

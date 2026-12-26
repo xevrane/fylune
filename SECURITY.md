@@ -52,5 +52,5 @@ Connecting Fylune creates a standard active device session on your Telegram acco
 If you discover a security issue (such as credential leakage, XSS vector, or session handling flaw):
 
 1. **Do not** open a public GitHub issue with exploit details.
-2. Report it privately via [GitHub Security Advisories](https://github.com/Ansh-Vortex/fylune/security/advisories/new) (`Security → Advisories → Report a vulnerability`).
+2. Report it privately via [GitHub Security Advisories](https://github.com/xevrane/fylune/security/advisories/new) (`Security → Advisories → Report a vulnerability`).
 3. Include reproduction steps, affected files/versions, and potential impact. We will acknowledge reports promptly and coordinate a fix before public disclosure.

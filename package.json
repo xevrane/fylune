@@ -24,13 +24,13 @@
   ],
   "license": "MIT",
   "author": "Ansh-Vortex (https://github.com/Ansh-Vortex)",
-  "homepage": "https://github.com/Ansh-Vortex/fylune",
+  "homepage": "https://github.com/xevrane/fylune",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Ansh-Vortex/fylune.git"
+    "url": "https://github.com/xevrane/fylune.git"
   },
   "bugs": {
-    "url": "https://github.com/Ansh-Vortex/fylune/issues"
+    "url": "https://github.com/xevrane/fylune/issues"
   },
   "packageManager": "pnpm@10.18.3",
   "dependencies": {

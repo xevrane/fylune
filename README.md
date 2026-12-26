@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Ansh-Vortex/fylune">
+<a href="https://github.com/xevrane/fylune">
   <img src="public/favicon.svg" alt="Fylune Logo" width="84" height="84" />
 </a>
 
@@ -23,7 +23,7 @@
 </p>
 
 <p>
-  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAnsh-Vortex%2Ffylune">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fxevrane%2Ffylune">
     <img src="https://vercel.com/button" alt="Deploy with Vercel" />
   </a>
 </p>
@@ -292,7 +292,7 @@ Every MTProto client needs an `api_id` and `api_hash` registered on a Telegram a
 
 ```bash
 # Clone the repository
-git clone https://github.com/Ansh-Vortex/fylune.git
+git clone https://github.com/xevrane/fylune.git
 cd fylune
 
 # Install dependencies
@@ -323,7 +323,7 @@ pnpm preview     # Local preview server for dist/
 
 Fylune ships with [`vercel.json`](vercel.json) configured for SPA routing, `/cdn/:chatId/:msgId/:fileName` rewrites, and sandbox CSP headers.
 
-1. Click **[Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAnsh-Vortex%2Ffylune)** or import [`Ansh-Vortex/fylune`](https://github.com/Ansh-Vortex/fylune) in the Vercel dashboard.
+1. Click **[Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fxevrane%2Ffylune)** or import [`xevrane/fylune`](https://github.com/xevrane/fylune) in the Vercel dashboard.
 2. Confirm build settings (**Framework Preset**: `Vite`, **Install Command**: `pnpm install`, **Build Command**: `pnpm build`, **Output Directory**: `dist`, **Node.js**: `22.x`).
 3. Configure **Environment Variables**:
 
@@ -363,7 +363,7 @@ docker compose up -d --build
 docker compose --profile full up -d
 ```
 
-Tagged releases also publish multi-arch (`linux/amd64`, `linux/arm64`) images to `ghcr.io/ansh-vortex/fylune`.
+Tagged releases also publish multi-arch (`linux/amd64`, `linux/arm64`) images to `ghcr.io/xevrane/fylune`.
 
 #### Option 2 — Standalone Node.js Server
 ```bash
@@ -421,11 +421,11 @@ curl -X DELETE "https://your-fylune-host/api/v1/files/412" \
 
 <div align="center">
 
-<a href="https://www.star-history.com/#Ansh-Vortex/fylune&Date">
+<a href="https://www.star-history.com/#xevrane/fylune&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Ansh-Vortex/fylune&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Ansh-Vortex/fylune&type=Date" />
-   <img alt="Fylune GitHub Star History Chart" src="https://api.star-history.com/svg?repos=Ansh-Vortex/fylune&type=Date" width="760" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=xevrane/fylune&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=xevrane/fylune&type=Date" />
+   <img alt="Fylune GitHub Star History Chart" src="https://api.star-history.com/svg?repos=xevrane/fylune&type=Date" width="760" />
  </picture>
 </a>
 
