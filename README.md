@@ -437,4 +437,4 @@ curl -X DELETE "https://your-fylune-host/api/v1/files/412" \
 
 - [Architecture Guide](docs/ARCHITECTURE.md) — MTProto session lifecycle, IndexedDB schema, and UI state flow
 - [Security Policy](SECURITY.md) — Threat model, browser persistence boundaries, and vulnerability reporting
-- [MIT License](LICENSE) — Copyright © 2026 [Ansh-Vortex](https://github.com/Ansh-Vortex) and Fylune Contributors
+- [MIT License](LICENSE) — Copyright © 2026 [xevrane](https://github.com/xevrane) and Fylune Contributors
