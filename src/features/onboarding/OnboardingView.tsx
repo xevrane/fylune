@@ -231,7 +231,7 @@ export function OnboardingView() {
               </a>
               <span aria-hidden="true">·</span>
               <a
-                href="https://github.com/Ansh-Vortex/fylune"
+                href="https://github.com/xevrane/fylune"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-6 items-center gap-1 transition-colors hover:text-foreground"
